@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+captures/
+
+# Local machine config
+local.properties
+
+# IDE
+.idea/
+*.iml
+.captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing (do not commit)
+keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# Build output / artifacts (use GitHub Releases instead)
+*.apk
+*.aab
+
+# Local test screenshots
+/*.png
+
+# OS
+.DS_Store
+Thumbs.db
