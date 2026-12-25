@@ -51,12 +51,6 @@ HostChat — это Kotlin + Jetpack Compose (Material 3) приложение �
 
 Для release-подписи нужен локальный `keystore.properties` (не коммитится) и файл keystore. Шаблон: `keystore.properties.example`.
 
-## Примечания
-
-- Реальные адреса серверов, токены, пароли, keystore и локальные пути не должны попадать в репозиторий.
-- Папки/файлы сборки и IDE (build/, .gradle/, .idea/, local.properties, keystore) исключены .gitignore.
-- APK-файлы намеренно не публикуются в репозитории — для них лучше использовать раздел Releases.
-
 ## Лицензия
 
 MIT — см. файл [LICENSE](LICENSE).
