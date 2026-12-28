@@ -11,6 +11,15 @@ HostChat talks to the Open WebUI API directly and draws its own interface with J
 
 ---
 
+<img width="240" alt="Screenshot_20261228-131842" src="https://github.com/user-attachments/assets/ab8ffff6-0a2b-49b5-963f-a30c074ff8e7" />
+
+
+<img width="240" alt="Screenshot_20261228-132346" src="https://github.com/user-attachments/assets/3faf9590-8be9-4289-83ff-13de7fcf7470" />
+
+
+<img width="240" alt="Screenshot_20261228-132405" src="https://github.com/user-attachments/assets/6bcc31cd-5706-4b3b-8db6-3795032c410b" />
+
+
 ## Features
 
 ### Connection and sign-in
